@@ -96,7 +96,7 @@
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
-<h4>TOH-Fの役職</h4>
+<h4>TOH-Pkoの役職</h4>
 
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
