@@ -11,7 +11,7 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoの役職</h4>
-<li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC">スタンドマスター</a></li>
+  <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC">スタンドマスター</a></li><br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
