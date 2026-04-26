@@ -1,5 +1,5 @@
 # Welcome to the TownOfHost-Pko Wiki!
-このWikiではTOHPkoのことについて紹介していくよ！
+このWikiではTOHPkoのことについて紹介していくよ！<br>
 誤字脱字は多分ないと思うけど、あったら指摘してくれると嬉しいです！
 
 # Town Of Host-Pko
