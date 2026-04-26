@@ -11,13 +11,19 @@
 この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
 この Mod の問題などに関して公式に問い合わせないでください。<br>
 
-この Mod はTOH,TOHKに役職や機能など追加したModです
+この Mod はTOH,TOHKに役職や機能など追加したModです<br>
 TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-Pkoに報告してください。<br>
 
 また、TOH-Pkoに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/PQ5CrVHC25)でのみ受け付けております。<br>
 
-[本家TOHはこちら](https://github.com/tukasa0001/TownOfHost)<br>
-[TOHKはこちら](https://github.com/KYMario/TownOfHost-K)<br>
+## 公式ディスコードサーバーについて
+
+こちらのディスコードサーバーでは<br>
+・雑談・質問<br>
+・提案<br>
+・バグ報告<br>
+などが主に可能です。<br>
+提案やバグ報告はここでのみ受け付けています<br>
 
 ## リリース
 AmongUsバージョン : **17.3.0**~<br>
