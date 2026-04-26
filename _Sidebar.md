@@ -12,6 +12,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoの役職</h4>
 
+<h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
