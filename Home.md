@@ -1,5 +1,7 @@
 # Welcome to the TownOfHost-Pko Wiki!
-このWikiではTOHPkoのことについて紹介していくよ！<br>
+<img width="789" height="410" alt="TownOfHost-PKO-logo" src="https://github.com/user-attachments/assets/1a91078d-b924-4040-a56d-ec37fcfd6752" />
+
+このWikiではTOH-Pkoのことについて紹介していくよ！<br>
 誤字脱字は多分ないと思うけど、あったら指摘してくれると嬉しいです！
 
 # Town Of Host-Pko
