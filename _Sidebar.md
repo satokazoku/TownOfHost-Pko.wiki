@@ -12,7 +12,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoの役職</h4>
 <ul>
-  <li><a href="URL">イビルゲッサー</a></li>
+  <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%82%A4%E3%83%93%E3%83%AB%E3%82%B2%E3%83%83%E3%82%B5%E3%83%BC">イビルゲッサー</a></li>
   <li><a href="URL">自爆魔</a></li>
   <li><a href="https://github.com/satokazoku/TownOfHost-Pko/wiki/スタンドマスター">スタンドマスター</a></li>
   <li><a href="URL">ダブルキラー</a></li>
