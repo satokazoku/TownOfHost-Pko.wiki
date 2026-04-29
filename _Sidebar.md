@@ -79,7 +79,7 @@
 <details close>
 <summary>マッドメイト系役職</summary>
 <h4>TOH-Pkoの役職</h4>
-
+・ [[マッドメイト系役職について]]<br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -298,6 +298,18 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストリセッター">ゴーストリセッター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストルーモア">ゴーストルーモア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/守護天使">守護天使</a></li>
+</ul>
+</details>
+
+<details close>
+<summary>TOH-Pkoの追加設定</summary>
+インポスター<br>
+<br>
+クルーメイト<br>
+・ [シーアの追加設定]<br>
+<br>
+ニュートラル<br>
+
 </ul>
 </details>
 
