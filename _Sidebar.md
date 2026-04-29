@@ -11,7 +11,6 @@
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoの役職</h4>
-<ul>
 ・ [[イビルゲッサー]]<br>
 ・ [[自爆魔]]<br>
 ・ [[スタンドマスター]]<br>
