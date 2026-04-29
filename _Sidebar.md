@@ -15,9 +15,10 @@
 ・　[[イビルゲッサー]]<br>
 ・　[[自爆魔]]<br>
 ・ [[スタンドマスター]]<br>
-  <li><a href="[URL](https://github.com/satokazoku/TownOfHost-Pko/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%82%AD%E3%83%A9%E3%83%BC)">ダブルキラー</a></li>
-  <li><a href="URL">チェイサー</a></li>
-  <li><a href="URL">波動砲</a></li>
+・　[[ダブルキラー]]<br>
+・ [[チェィサー]]<br>
+・ [[波動砲]]<br>
+
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
