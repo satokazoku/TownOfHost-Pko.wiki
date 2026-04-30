@@ -307,12 +307,11 @@
 <details close>
 <summary>TOH-Pkoの追加設定</summary>
 インポスター<br>
-<br>
+<li>==なし==</li><br>
 クルーメイト<br>
 ・ [[シーアの追加設定]]<br>
-<br>
 ニュートラル<br>
-
+<li>==なし==</li><br>
 </ul>
 </details>
 
