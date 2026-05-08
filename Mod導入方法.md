@@ -15,11 +15,10 @@ Steamのインストールパスを変えていないのであれば<br>
 <img width="241" height="555" alt="image" src="https://github.com/user-attachments/assets/2b21f3c2-5c63-437c-98f1-001d1e3ae9ac" /><br>
 ## あとは起動したらModが導入されています！
 
+
 ***
 
 ## Epic版の場合
-<br>
 同じように、AmongUsのフォルダを開き、<br>
 (https://github.com/satokazoku/TownOfHost-Pko/releases/download/v3.23.11.28/TownOfHost-Pko_epic.zip)<br>
-[TownOfHost-Pko_epic.zip](https://github.com)
 をダウンロード、解凍を行い、Among Usのフォルダに貼り付け起動するとMODが起動されます。
