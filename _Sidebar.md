@@ -1,7 +1,7 @@
 [Home](https://github.com/satokazoku/TownOfHost-Pko/wiki)<br>
 ・[[Mod導入方法]]<br>
 ・[[アップデート方法]]<br>
-・[バグ報告の仕方]<br>
+・[[バグ報告の仕方]]<br>
 ・[[機能、提案提案方法]]<br>
 ・[[キーコマンド]]<br>
 ・[[チャットコマンド]]<br>
