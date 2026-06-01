@@ -110,14 +110,21 @@
 <details close>
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Pkoの役職</h4>
+・ [[ナイスイレイサー]]<br>
+・ [[ナイステレポーター]]<br>
 ・ [[村長]]<br>
 ・ [[霊媒師]]<br>
+・ [[さつまといも]]<br>
+・ [[賢者]]<br>
+・ [[子方]]<br>
 ・ [[パン屋]]<br>
 ・ [[ラビット]]<br>
 ・ [[サンタ]]<br>
 ・ [[プクプク]]<br>
 ・ [[ニムロッド]]<br>
 ・ [[ナイスゲッサー]]<br>
+・ [[ムービング]]<br>
+・ [[ヒッチハイカー]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 
 ※TOH-KのWikiページへ移動します
@@ -127,7 +134,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー">ナイスロガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー">フォーチュナー</a></li>  
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェリフ">シェリフ</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ(リストラ)</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ">ミーティングシェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狼少年">狼少年</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/占い師">占い師</a></li>
@@ -161,7 +168,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(第三陣営化)</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/雪だるま">雪だるま</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー">ウォーカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー">カムバッカー</a></li>
