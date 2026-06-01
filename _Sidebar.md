@@ -97,6 +97,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドトラッカー">マッドトラッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドチェンジャー">マッドチェンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベイト">マッドベイト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドハッカー">マッドハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドテラー">マッドテラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドリデュース">マッドリデュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドアベンジャー">マッドアベンジャー</a></li>
@@ -166,6 +167,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライター">ライター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター">スピードブースター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(第三陣営化)</a></li>
@@ -204,6 +206,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルウルフ">ジャッカルウルフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール">ジャッカルドール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー">カウントキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
