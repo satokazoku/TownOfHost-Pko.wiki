@@ -97,7 +97,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドトラッカー">マッドトラッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドチェンジャー">マッドチェンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベイト">マッドベイト</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドハッカー">マッドハッカー</a></li>
+  <li>マッドハッカー</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドテラー">マッドテラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドリデュース">マッドリデュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドアベンジャー">マッドアベンジャー</a></li>
