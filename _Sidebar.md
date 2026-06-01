@@ -152,7 +152,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>
-┗ ・ [[毒入りパン屋]]
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス">エクスプレス</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ストルナー">ストルナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a></li>
@@ -335,8 +334,9 @@
 </ul>
 <ul>
 クルーメイト<br>
-・ [[シーアの追加設定]]<br>
-・ [[パン屋の追加設定]]
+<li>[[シーアの追加設定]]</li>
+<li>[[パン屋の追加設定]]</li>
+└[[毒入りパン屋]]
 </ul>
 <ul>
 ニュートラル<br>
