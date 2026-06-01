@@ -254,7 +254,7 @@
 <details close>
 <summary>属性</summary>
 <h4>TOH-Pkoの役職</h4>
-・ ==Debuff==
+・ ==Debuff==<br>
 ・ [[スタミナー]]<br>
 ・ [[ジャンボ]]<br>
 <h4>TOH・TOHKの属性</h4>
