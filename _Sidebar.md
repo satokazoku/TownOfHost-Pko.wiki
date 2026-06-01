@@ -327,16 +327,18 @@
 </details>
 
 <details close>
-<summary>TOH-Pkoの追加設定</summary>
+<summary>TOH-Pkoの追加設定/仕様変更</summary>
 <ul>
 インポスター<br>
 <li>==なし==</li><br>
 </ul>
 <ul>
 クルーメイト<br>
+<li>[[シェリフの仕様変更]]</li>
 <li>[[シーアの追加設定]]</li>
 <li>[[パン屋の追加設定]]</li>
 └[[毒入りパン屋]]
+<li>[[シャイボーイの仕様変更]]</li>
 </ul>
 <ul>
 ニュートラル<br>
