@@ -169,7 +169,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(第三陣営化)</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/雪だるま">雪だるま</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー">ウォーカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー">カムバッカー</a></li>
