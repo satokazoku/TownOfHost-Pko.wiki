@@ -89,7 +89,6 @@
 <details close>
 <summary>マッドメイト系役職</summary>
 <h4>TOH-Pkoの役職</h4>
-・ [[マッドハッカー]]<br>
 ・ [[黒猫]]<br>
 ・ [[マッドメイト系役職について]]<br>
 <h4>TOH・TOHKの役職</h4>
@@ -103,6 +102,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドチェンジャー">マッドチェンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベイト">マッドベイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドテラー">マッドテラー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドハッカー">マッドハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドリデュース">マッドリデュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドアベンジャー">マッドアベンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドジェスター">マッドジェスター</a></li>
