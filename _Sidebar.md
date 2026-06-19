@@ -12,6 +12,7 @@
 ## ・[[★ホストの人は 必ず 読んでね★]]<br>
 
 ***
+[[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoの役職</h4>
