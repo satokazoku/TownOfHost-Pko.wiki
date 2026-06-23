@@ -15,7 +15,7 @@
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>TOH-Pkoで追加された役職</h4>
 ・ [[イビルゲッサー]]<br>
 ・ [[イビルムービング]]<br>
 ・ [[ミニマリスト]]<br>
@@ -87,7 +87,7 @@
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>TOH-Pkoで追加された役職</h4>
 ・ [[マッドシェリフ]]<br>
 ・ [[黒猫]]<br>
 ・ [[マッドメイト系役職について]]<br>
@@ -114,7 +114,7 @@
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>TOH-Pkoで追加された役職</h4>
 ・ [[ナイスイレイサー]]<br>
 ・ [[ナイスゲッサー]]<br>
 ・ [[ナイス猫又]]<br>
@@ -190,7 +190,7 @@
 </details>
 <details close>
 <summary>ニュートラル陣営</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>TOH-Pkoで追加された役職</h4>
 ・ [[波動砲ジャッカル]]<br>
 ・ [[スクラッチャー]]<br>
 ・ [[チャッター]]<br>
@@ -265,7 +265,7 @@
 
 <details close>
 <summary>属性</summary>
-<h4>TOH-Pkoの役職</h4>
+<h4>TOH-Pkoで追加された属性</h4>
 ・ ==Debuff==<br>
 ・ [[セキュアラー]]<br>
 ・ [[シーラー]]<br>
