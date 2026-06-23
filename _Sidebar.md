@@ -251,7 +251,7 @@
 <summary>コンビネーション役職</summary>
 <h4>TOH・TOHKの役職</h4>
 ・[[三つ子]]<br>
-<h4>
+<h4></h4>
 ※TOH-KのWikiページへ移動します
 <ul>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
