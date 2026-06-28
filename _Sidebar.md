@@ -361,7 +361,9 @@
 <details close>
 <summary>その他の役職/属性</summary>
 <h4>TOH-Pkoの役職</h4>
-
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
+・ [[自殺願望者]]<br>
+・ [[モイラ]]<br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -383,9 +385,9 @@ v4.32.17.80(Debug)<br>
 ・ [[ロケット]]<br>
 ・ [[スモークメーカー]]<br>
 ・ [[魔術師]]<br>
-・ [[イビルリンカー]]<br>
 ・ [[警察官]]<br>
 ・ [[牛乳屋]]<br>
+・ [[イビルリンカー]]<br>
 ・ [[ナイスリンカー]]<br>
 ・ [[ナイストラッパー]]<br>
 ・ [[鬼]]<br>
