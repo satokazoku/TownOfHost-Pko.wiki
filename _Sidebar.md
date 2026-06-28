@@ -360,7 +360,7 @@
 <details close>
 <summary>その他の役職/属性</summary>
 <h4>TOH-Pkoの役職</h4>
-・ リストラ役職
+リストラ役職<br>
 ・ <a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a><br>
 ・ [[自殺願望者]]<br>
 ・ [[モイラ]]<br>
