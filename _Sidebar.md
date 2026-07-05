@@ -361,22 +361,6 @@
 <details close>
 <summary>その他の役職/属性</summary>
 <h4>TOH-Pkoの役職</h4>
-リストラ役職<br>
-・ <a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a><br>
-・ [[自殺願望者]]<br>
-・ [[モイラ]]<br>
-Debug版でのみ実装<br>
-・ [[ヴィラン]] (v4.32.17.80Debug)<br>
-未完成<br>
-・ [[ロケット]]<br>
-・ [[スモークメーカー]]<br>
-・ [[魔術師]]<br>
-・ [[警察官]]<br>
-・ [[牛乳屋]]<br>
-・ [[イビルリンカー]]<br>
-・ [[ナイスリンカー]]<br>
-・ [[ナイストラッパー]]<br>
-・ [[鬼]]<br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -386,6 +370,29 @@ Debug版でのみ実装<br>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
+</ul>
+<h4>リストラ役職</h4>
+<ul>
+    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(クルー陣営)</a></li>
+    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
+    <li>[[自殺願望者]]</li>
+    <li>[[モイラ]]</li><br>
+</ul>
+<h4>Debug版でのみ実装</h4>
+<ul>
+    <li>[[ヴィラン]] (v4.32.17.80Debug)</li>
+</ul>
+<h4>未完成</h4>
+<ul>
+    <li>[[ロケット]]</li>
+    <li>[[スモークメーカー]]</li>
+    <li>[[魔術師]]</li>
+    <li>[[警察官]]</li>
+    <li>[[牛乳屋]]</li>
+    <li>[[イビルリンカー]]</li>
+    <li>[[ナイスリンカー]]</li>
+    <li>[[ナイストラッパー]]</li>
+    <li>[[鬼]]</li>
 </ul>
 </details>
 
