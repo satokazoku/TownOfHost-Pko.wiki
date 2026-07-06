@@ -207,6 +207,7 @@
 ・ [[パブロフのオーナー]]<br>
 ・ [[スタンドマスター]]<br>
 ・ [[忘却者]]<br>
+・ [[独裁者]]<br>
 ・ [[バットガール]]<br>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
@@ -249,8 +250,9 @@
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOH・TOHKの役職</h4>
-・[[三つ子]]<br>
-<h4></h4>
+<li>[[三つ子]]</li>
+<li>[[加虐者と被虐者]]</li>
+<h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドライバーとブレイド">ドライバーとブレイド</a></li>
