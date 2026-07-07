@@ -250,7 +250,7 @@
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOHPkoで追加された役職</h4>
-・ [[三つ子]]
+・ [[三つ子]]<br>
 ・ [[加虐者と被虐者]]
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
