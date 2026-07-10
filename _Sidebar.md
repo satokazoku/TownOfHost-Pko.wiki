@@ -61,7 +61,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/メアー">メアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プログレスキラー">プログレスキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インサイダー">インサイダー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モグラ">モグラ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンチレポーター">アンチレポーター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレイサー">イレイサー</a></li>
@@ -171,6 +170,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドクター">ドクター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーア">シーア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイキック">サイキック</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サテライト">サテライト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライター">ライター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター">スピードブースター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
@@ -235,7 +235,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
