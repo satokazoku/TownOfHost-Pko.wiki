@@ -222,7 +222,6 @@
 ・ [[パブロフのオーナー]]<br>
 ・ [[スタンドマスター]]<br>
 ・ [[海賊]]<br>
-・ [[忘却者]]<br>
 ・ [[独裁者]]<br>
 ・ [[バットガール]]<br>
 <h4>TOH・TOHKの役職</h4>
@@ -396,7 +395,8 @@
 <ul>
     <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(クルー陣営)</a></li>
     <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
-    <li>[[モイラ]]</li><br>
+    <li>[[モイラ]]</li>
+    <li>[[忘却者]]</li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
