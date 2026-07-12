@@ -212,6 +212,7 @@
 ・ [[キューピッド]]<br>
 ・ [[イーター]]<br>
 ・ [[爆ぜ師]]<br>
+・ [[自殺願望者]]<br>
 ・ [[ゾンビ]]<br>
 ・ [[神]]<br>
 ・ [[陰陽師]]<br>
@@ -395,7 +396,6 @@
 <ul>
     <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(クルー陣営)</a></li>
     <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
-    <li>[[自殺願望者]]</li>
     <li>[[モイラ]]</li><br>
 </ul>
 <h4>Debug版でのみ実装</h4>
