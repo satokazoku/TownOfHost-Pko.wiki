@@ -13,31 +13,37 @@
 ## ・[[★ホストの人は 必ず 読んでね★]]<br>
 
 ***
+
 ### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-・ [[イビルゲッサー]]<br>
-・ [[イビルムービング]]<br>
-・ [[ミニマリスト]]<br>
-・ [[イビルリンカー]]<br>
-・ [[自爆魔]]<br>
-・ [[スウーパー]]<br>
-・ [[イビルスタンドマスター]]<br>
-・ [[波動砲]]<br>
-・ [[ダブルキラー]]<br>
-・ [[侍]]<br>
-・ [[テレポーター]]<br>
-・ [[エボルバー]]<br>
-・ [[ビギナーインポスター]]<br>
-・ [[マスマーダー]]<br>
-・ [[タイムリーパー]]<br>
-・ [[チェイサー]]<br>
+<ul>
+  <li>[[イビルゲッサー]]</li>
+  <li>[[イビルムービング]]</li>
+  <li>[[ミニマリスト]]</li>
+  <li>[[イビルリンカー]]</li>
+  <li>[[自爆魔]]</li>
+  <li>[[スウーパー]]</li>
+  <li>[[イビルスタンドマスター]]</li>
+  <li>[[波動砲]]</li>
+  <li>[[ダブルキラー]]</li>
+  <li>[[侍]]</li>
+  <li>[[テレポーター]]</li>
+  <li>[[エボルバー]]</li>
+  <li>[[ビギナーインポスター]]</li>
+  <li>[[マスマーダー]]</li>
+  <li>[[タイムリーパー]]</li>
+  <li>[[チェイサー]]</li>
+</ul>
+
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
-┗ ・ <a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a>
+    <ul>
+      <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
+    </ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャンパー">ジャンパー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルハッカー">イビルハッカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルトラッカー">イビルトラッカー</a></li>
@@ -90,11 +96,14 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インポスター役職の設定">インポスター役職の設定</a></li>
 </ul>
 </details>
+
 <details close>
 <summary>マッドメイト系役職</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-・ [[マッドシェリフ]]<br>
-・ [[黒猫]]<br>
+<ul>
+  <li>[[マッドシェリフ]]</li>
+  <li>[[黒猫]]</li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -116,35 +125,37 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト系役職の設定">マッドメイト系役職の設定</a></li>
 </ul>
 </details>
+
 <details close>
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-・ [[ナイスイレイサー]]<br>
-・ [[ナイスゲッサー]]<br>
-・ [[ナイス猫又]]<br>
-・ [[ナイスリンカー]]<br>
-・ [[ナイストラッパー]]<br>
-・ [[ナイステレポーター]]<br>
-・ [[ナイスワーカホリック]]<br>
-・ [[魔法少女]]<br>
-・ [[村長]]<br>
-・ [[波動砲シェリフ]]<br>
-・ [[あやしい占い師]]<br>
-・ [[霊媒師]]<br>
-・ [[ジェイラー]]<br>
-・ [[ニムロッド]]<br>
-・ [[ワルキューレ]]<br>
-・ [[牛乳屋]]<br>
-・ [[さつまといも]]<br>
-・ [[賢者]]<br>
-・ [[子方]]<br>
-・ [[ラビット]]<br>
-・ [[サンタ]]<br>
-・ [[ムービング]]<br>
-・ [[プクプク]]<br>
-・ [[ヒッチハイカー]]<br>
-<h4>AmongUsバニラ・TOH・TOHKの役職</h4>
-
+<ul>
+  <li>[[ナイスイレイサー]]</li>
+  <li>[[ナイスゲッサー]]</li>
+  <li>[[ナイス猫又]]</li>
+  <li>[[ナイスリンカー]]</li>
+  <li>[[ナイストラッパー]]</li>
+  <li>[[ナイステレポーター]]</li>
+  <li>[[ナイスワーカホリック]]</li>
+  <li>[[魔法少女]]</li>
+  <li>[[村長]]</li>
+  <li>[[波動砲シェリフ]]</li>
+  <li>[[あやしい占い師]]</li>
+  <li>[[霊媒師]]</li>
+  <li>[[ジェイラー]]</li>
+  <li>[[ニムロッド]]</li>
+  <li>[[ワルキューレ]]</li>
+  <li>[[牛乳屋]]</li>
+  <li>[[さつまといも]]</li>
+  <li>[[賢者]]</li>
+  <li>[[子方]]</li>
+  <li>[[ラビット]]</li>
+  <li>[[サンタ]]</li>
+  <li>[[ムービング]]</li>
+  <li>[[プクプク]]</li>
+  <li>[[ヒッチハイカー]]</li>
+</ul>
+<h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
@@ -198,31 +209,34 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
 </ul>
 </details>
+
 <details close>
 <summary>ニュートラル陣営</summary>
 <h4>TOH-Pkoで追加された役職</h4>
-・ [[波動砲ジャッカル]]<br>
-・ [[ハッピージェスター]]<br>
-・ [[鬼]]<br>
-・ [[弁護士]]<br>
-・ [[スクラッチャー]]<br>
-・ [[決闘者]]<br>
-・ [[チャッター]]<br>
-・ [[キューピッド]]<br>
-・ [[イーター]]<br>
-・ [[爆ぜ師]]<br>
-・ [[自殺願望者]]<br>
-・ [[ゾンビ]]<br>
-・ [[神]]<br>
-・ [[陰陽師]]<br>
-・ [[フリーター]]<br>
-・ [[マグロ]]<br>
-・ [[スペランカー]]<br>
-・ [[パブロフのオーナー]]<br>
-・ [[スタンドマスター]]<br>
-・ [[海賊(編集中)]]<br>
-・ [[独裁者]]<br>
-・ [[バットガール]]<br>
+<ul>
+  <li>[[波動砲ジャッカル]]</li>
+  <li>[[ハッピージェスター]]</li>
+  <li>[[鬼]]</li>
+  <li>[[弁護士]]</li>
+  <li>[[スクラッチャー]]</li>
+  <li>[[決闘者]]</li>
+  <li>[[チャッター]]</li>
+  <li>[[キューピッド]]</li>
+  <li>[[イーター]]</li>
+  <li>[[爆ぜ師]]</li>
+  <li>[[自殺願望者]]</li>
+  <li>[[ゾンビ]]</li>
+  <li>[[神]]</li>
+  <li>[[陰陽師]]</li>
+  <li>[[フリーター]]</li>
+  <li>[[マグロ]]</li>
+  <li>[[スペランカー]]</li>
+  <li>[[パブロフのオーナー]]</li>
+  <li>[[スタンドマスター]]</li>
+  <li>[[海賊(編集中)]]</li>
+  <li>[[独裁者]]</li>
+  <li>[[バットガール]]</li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -263,9 +277,11 @@
 <details close>
 <summary>コンビネーション役職</summary>
 <h4>TOHPkoで追加された役職</h4>
-・ [[加虐者と被虐者]]<br>
-・ [[ポーカーフェイス]]<br>
-・ [[三つ子]]<br>
+<ul>
+  <li>[[加虐者と被虐者]]</li>
+  <li>[[ポーカーフェイス]]</li>
+  <li>[[三つ子]]</li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -281,14 +297,19 @@
 <details close>
 <summary>属性</summary>
 <h4>TOH-Pkoで追加された属性</h4>
-・ ==Debuff==<br>
-・ [[セキュアラー]]<br>
-・ [[シーラー]]<br>
-・ [[スタミナー]]<br>
-・ [[ジャンボ]]<br>
+==Buff==
+<ul>
+  <li>なし</li>
+</ul>
+==Debuff==
+<ul>
+  <li>[[セキュアラー]]</li>
+  <li>[[シーラー]]</li>
+  <li>[[スタミナー]]</li>
+  <li>[[ジャンボ]]</li>
+</ul>
 <h4>TOH・TOHKの属性</h4>
 ※TOH-KのWikiページへ移動します
-
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/徒党">徒党</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天邪鬼">天邪鬼</a></li>
@@ -296,7 +317,9 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタック">スタック</a></li>
-  <li>==Buff==</li>
+</ul>
+==Buff==
+<ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
@@ -313,7 +336,9 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライティング">ライティング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ムーン">ムーン</a></li>
-  <li>==Debuff==</li>
+</ul>
+==Debuff==
+<ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アムネシア">アムネシア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ニュース">ニュース</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スロースターター">スロースターター</a></li>
@@ -334,7 +359,9 @@
 <details close>
 <summary>幽霊役職</summary>
 <h4>TOH-Pkoの役職</h4>
-
+<ul>
+  <li>なし</li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -354,29 +381,31 @@
 
 <details close>
 <summary>TOH-Pkoの追加設定/仕様変更</summary>
+インポスター
 <ul>
-インポスター<br>
-<li>==なし==</li><br>
+  <li>なし</li>
 </ul>
+クルーメイト
 <ul>
-クルーメイト<br>
-<li>[[シェリフ(Pko)]]</li>
-<li>[[シーアの追加設定]]</li>
-<li>[[パン屋の追加設定]]</li>
-<li>[[シャイボーイの仕様変更]]</li>
+  <li>[[シェリフ(Pko)]]</li>
+  <li>[[シーアの追加設定]]</li>
+  <li>[[パン屋の追加設定]]</li>
 </ul>
+ニュートラル
 <ul>
-ニュートラル<br>
-<li>[[ジャッカルドールの追加設定]]</li>
-<li>[[ジェスターの追加設定]]</li>
-<li>[[オポチュニストの追加設定]]</li>
-</ul>
-
+  <li>[[ジャッカルドールの追加設定]]</li>
+  <li>[[ジェスターの追加設定]]</li>
+  <li>[[オポチュニストの追加設定]]</li>
+<ul>
+<!-- 役職一覧と統合予定 -->
 </details>
 
 <details close>
 <summary>その他の役職/属性</summary>
 <h4>TOH-Pkoの役職</h4>
+<ul>
+  <li>なし</li>
+</ul>
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
@@ -388,39 +417,42 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
 </ul>
 </details >
+
 <details close>
 <summary>正式版にはいない役職/属性</summary>
 <h4>リストラ役職</h4>
 <ul>
-    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ(クルー陣営)</a></li>
-    <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
-    <li>[[モイラ]]</li>
-    <li>[[忘却者]]</li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
+  <li>[[モイラ]]</li>
+  <li>[[忘却者]]</li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
-    <li>[[ヴィラン]] (v4.32.17.80Debug)</li>
+  <li>[[ヴィラン]] (v4.32.17.80Debug)</li>
 </ul>
 <h4>未完成</h4>
 <ul>
-    <li>[[ロケット]]</li>
-    <li>[[スモークメーカー]]</li>
-    <li>[[魔術師]]</li>
-    <li>[[警察官]]</li>
-    <li>[[イビルトラッパー]]</li>
-    <li>[[ナイス赤ずきん]]</li>
-    <li>[[三匹の子豚]]</li>
-    <li>[[ジャッカルシーア]]</li>
-    <li>[[モニカ]]</li>
-    <li>[[ゴーストサボタージュ]]</li>
-    <li>[[ゴーストフラッドライター]]</li>
+  <li>[[ロケット]]</li>
+  <li>[[スモークメーカー]]</li>
+  <li>[[魔術師]]</li>
+  <li>[[警察官]]</li>
+  <li>[[イビルトラッパー]]</li>
+  <li>[[ナイス赤ずきん]]</li>
+  <li>[[三匹の子豚]]</li>
+  <li>[[ジャッカルシーア]]</li>
+  <li>[[モニカ]]</li>
+  <li>[[ゴーストサボタージュ]]</li>
+  <li>[[ゴーストフラッドライター]]</li>
 </ul>
 </details>
 
 ***
+
 - [[モード/設定一覧]]
 - [[その他機能/設定一覧]]
+
 ***
 
-・ [[役職移植ガイドライン]]<br>
-・ [[Forkについて]]<br>
+- [[役職移植ガイドライン]]
+- [[Forkについて]]
