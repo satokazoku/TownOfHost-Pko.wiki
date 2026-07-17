@@ -207,6 +207,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター">ベントマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー">ベントオープナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/クルーメイト役職の設定">クルーメイト役職の設定</a></li>
 </ul>
 </details>
 
@@ -376,6 +377,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストリセッター">ゴーストリセッター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゴーストルーモア">ゴーストルーモア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/守護天使">守護天使</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/幽霊役職の設定">幽霊役職の設定</a></li>
 </ul>
 </details>
 
@@ -400,7 +402,7 @@
 </details>
 
 <details close>
-<summary>その他の役職/属性</summary>
+<summary>その他の特殊役職/属性</summary>
 <h4>TOH-Pkoの役職</h4>
 <ul>
   <li>なし</li>
@@ -414,6 +416,8 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/保安官">保安官</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
 </ul>
 </details >
 
