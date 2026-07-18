@@ -129,6 +129,11 @@
 
 <details close>
 <summary>クルーメイト陣営</summary>
+<h4>TOH-Kから仕様変更された役職</h4>
+<ul>
+  <li>[[シェリフ(Pko)]]</li>
+  <li>[[パン屋(Pko)]]</li>
+</ul>
 <h4>TOH-Pkoで追加された役職</h4>
 <ul>
   <li>[[ナイスイレイサー]]</li>
@@ -163,7 +168,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー">ナイスロガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/フォーチュナー">フォーチュナー</a></li>  
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェリフ">シェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ">ミーティングシェリフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狼少年">狼少年</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/占い師">占い師</a></li>
@@ -179,7 +183,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アナライザー">アナライザー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス">エクスプレス</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ストルナー">ストルナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a></li>
@@ -214,6 +217,12 @@
 
 <details close>
 <summary>ニュートラル陣営</summary>
+<h4>TOH-Kから仕様変更された役職</h4>
+<ul>
+  <li>[[ジャッカルドール(Pko)]]</li>
+  <li>[[ジェスター(Pko)]]</li>
+  <li>[[オポチュニスト(Pko)]]</li>
+</ul>
 <h4>TOH-Pkoで追加された役職</h4>
 <ul>
   <li>[[波動砲ジャッカル]]</li>
@@ -246,7 +255,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルウルフ">ジャッカルウルフ</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール">ジャッカルドール</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー">カウントキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/死神">死神</a></li>
@@ -256,7 +264,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェフ">シェフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師">ペスト医師</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー">カースメーカー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジェスター">ジェスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー">エクスキューショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マドンナ">マドンナ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マスメディア">マスメディア</a></li>
@@ -266,7 +273,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミッショナー">ミッショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
@@ -381,26 +387,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/守護天使">守護天使</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/幽霊役職の設定">幽霊役職の設定</a></li>
 </ul>
-</details>
-
-<details close>
-<summary>TOH-Pkoの追加設定/仕様変更</summary>
-インポスター
-<ul>
-  <li>なし</li>
-</ul>
-クルーメイト
-<ul>
-  <li>[[シェリフ(Pko)]]</li>
-  <li>[[パン屋(Pko)]]</li>
-</ul>
-ニュートラル
-<ul>
-  <li>[[ジャッカルドール(Pko)]]</li>
-  <li>[[ジェスター(Pko)]]</li>
-  <li>[[オポチュニストの追加設定]]</li>
-<ul>
-<!-- 役職一覧と統合予定 -->
 </details>
 
 <details close>
