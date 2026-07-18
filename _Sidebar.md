@@ -332,6 +332,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リベンジャー">リベンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピーディング">スピーディング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ガーディング">ガーディング</a></li>
+  <li>アブソーブ</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マネジメント">マネジメント</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーイング">シーイング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
