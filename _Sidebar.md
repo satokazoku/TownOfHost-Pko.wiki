@@ -126,7 +126,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドジェスター">マッドジェスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベトレイヤー">マッドベトレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドワーカー">マッドワーカー</a></li>
-  <li>マッドウェア</li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドウェア">マッウェア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイドキックマッドメイト">サイドキックマッドメイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト系役職の設定">マッドメイト系役職の設定</a></li>
 </ul>
@@ -360,7 +360,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リベンジャー">リベンジャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピーディング">スピーディング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ガーディング">ガーディング</a></li>
-  <li>アブソーブ</li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アブソーブ">アブソーブ</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マネジメント">マネジメント</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーイング">シーイング</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
