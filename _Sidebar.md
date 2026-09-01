@@ -65,7 +65,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バルーナー">バルーナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジシャン">マジシャン</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プロボーラー">プロボーラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テレポートキラー">テレポートキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/花火職人">花火職人</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクトセーバー">コネクトセーバー</a></li>
