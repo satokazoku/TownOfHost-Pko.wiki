@@ -5,7 +5,7 @@
 <img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/0ad5b99c-ef2f-4a86-a6a1-38e69f13491e" />
 
 ## 役職概要
-ワンクリックボタンをして穴を掘る<br>
+ワンクリックボタンを押して穴を掘る<br>
 穴を掘った後、キルボタンを使用して<br>
 キルターゲットを掘った穴に落としてキルをする<br>
 
