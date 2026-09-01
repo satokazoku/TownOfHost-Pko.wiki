@@ -1,11 +1,11 @@
 # プロボーラー
 陣営: インポスター<br>
-判定: ファントム
+判定: ファントム<br>
 
 <img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/0ad5b99c-ef2f-4a86-a6a1-38e69f13491e" />
 
 ## 役職概要
-シェイプシフトをして穴を掘る<br>
+ワンクリックボタンをして穴を掘る<br>
 穴を掘った後、キルボタンを使用して<br>
 キルターゲットを掘った穴に落としてキルをする<br>
 
