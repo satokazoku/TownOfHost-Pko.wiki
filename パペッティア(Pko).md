@@ -29,5 +29,5 @@
 ## 補足説明/仕様
 ・パペットは<a href="https://github.com/KYMario/TownOfHost-K/wiki/君臨者">君臨者</a>、仲間のインポスターをキルすることが出来ません。<br>
 ・パペット作成対象が<a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a>,<a href="https://github.com/KYMario/TownOfHost-K/wiki/インセンダー">インセンダー</a>でも効果は発揮されません<br>
-・パペットが[[ベイト]],[[インセンダー]]をキルすると効果が発揮されます<br>
+・パペットがが<a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a>,<a href="https://github.com/KYMario/TownOfHost-K/wiki/インセンダー">インセンダー</a>をキルすると効果が発揮されます<br>
 ・パペット作成後、`パペット有効化までの時間`が経過するまではキルが行われません
