@@ -77,8 +77,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペンギン">ペンギン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムシーフ">タイムシーフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ヴァンパイア">ヴァンパイア</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パペッティア">パペッティア</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーロック">ウォーロック</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/メアー">メアー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プログレスキラー">プログレスキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インサイダー">インサイダー</a></li>
