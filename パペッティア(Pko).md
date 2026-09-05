@@ -32,3 +32,6 @@
 ・パペット作成対象が<a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a>,<a href="https://github.com/KYMario/TownOfHost-K/wiki/インセンダー">インセンダー</a>でも効果は発揮されません<br>
 ・パペットがが<a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a>,<a href="https://github.com/KYMario/TownOfHost-K/wiki/インセンダー">インセンダー</a>をキルすると効果が発揮されます<br>
 ・パペット作成後、`パペット有効化までの時間`が経過するまではキルが行われません
+
+## Kからの追加/変更点
+・モードの概念を導入し、通常キル可能にしました
