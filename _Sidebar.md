@@ -433,6 +433,9 @@
   <li>[[黒猫]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
+  <li>[[モニカ]]</li>
+  <li>[[忘却者]]</li>
+  <li>[[モイラ]]</li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
