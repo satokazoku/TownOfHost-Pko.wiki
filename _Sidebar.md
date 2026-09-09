@@ -150,6 +150,7 @@
   <li>[[ナイストラッパー]]</li>
   <li>[[ナイステレポーター]]</li>
   <li>[[ナイスワーカホリック]]</li>
+  <li>[[波動砲シェリフ]]</li>
   <li>[[地蔵]]</li>
   <li>[[魔法少女]]</li>
   <li>[[村長]]</li>
@@ -420,7 +421,6 @@
   <li>[[タイムリーパー]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
-  <li>[[波動砲シェリフ]]</li>
   <li>[[さつまといも]]</li>
   <li>[[ヒッチハイカー]]</li>
   <li>[[爆ぜ師]]</li>
