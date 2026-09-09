@@ -39,7 +39,6 @@
   <li>[[イビルスタンドマスター]]</li>
   <li>[[波動砲]]</li>
   <li>[[ダブルキラー]]</li>
-  <li>[[ロケット]]</li>
   <li>[[侍]]</li>
   <li>[[テレポーター]]</li>
   <li>[[エボルバー]]</li>
@@ -436,6 +435,7 @@
   <li>[[忘却者]]</li>
   <li>[[モイラ]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
+  <li>[[ロケット]]</li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
