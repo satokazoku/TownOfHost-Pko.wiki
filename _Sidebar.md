@@ -96,7 +96,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カーサー">カーサー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リミッター">リミッター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リローダー">リローダー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/クイックキラー">クイックキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノーティファー">ノーティファー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ボーダーキラー">ボーダーキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デクレッシェンド">デクレッシェンド</a></li>
