@@ -28,7 +28,7 @@ TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-
 wikiのミスもサーバー内の`質問、チーター公開ルーム勧誘報告板`内の`wikiミス指摘はこちらから`フォーラムで受け付けています<br>
 
 ## リリース
-AmongUsバージョン : **17.3.0**~<br>
+AmongUsバージョン : **18.0.0**~<br>
 
 **最新版は[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases/latest)**<br>
 過去バージョンは[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases)<br>
