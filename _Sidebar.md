@@ -145,7 +145,6 @@
 <ul>
   <li>[[ナイスイレイサー]]</li>
   <li>[[ナイスゲッサー]]</li>
-  <li>[[ナイス猫又]]</li>
   <li>[[ナイスリンカー]]</li>
   <li>[[ナイストラッパー]]</li>
   <li>[[ナイステレポーター]]</li>
@@ -437,6 +436,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
   <li>[[ロケット]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
+  <li>[[ナイス猫又]]</li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
