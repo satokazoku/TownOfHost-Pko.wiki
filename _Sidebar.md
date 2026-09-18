@@ -22,6 +22,7 @@
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
   <li>[[プロボーラー(Pko)]]</li>
+  <li>[[ヴァンパイア(Pko)]]</li>
   <li>[[パペッティア(Pko)]]</li>
   <li>[[ウォーロック(Pko)]]</li>
   <li>[[クイックキラー(Pko)]]</li>
@@ -313,6 +314,10 @@
 
 <details close>
 <summary>属性</summary>
+<h4>TOH-Kから仕様変更された役職</h4>
+<ul>
+  <li>[[パワフル(Pko)]]</li>
+</ul>
 <h4>TOH-Pkoで追加された属性</h4>
 ==Buff==
 <ul>
