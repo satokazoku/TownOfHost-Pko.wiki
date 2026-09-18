@@ -1,4 +1,7 @@
 [Home](https://github.com/satokazoku/TownOfHost-Pko/wiki)<br>
+
+***
+
 - [[Mod導入方法]]<br>
 - [[アップデート方法]]<br>
 - [[バグ報告の仕方]]<br>
@@ -9,14 +12,11 @@
 - [[よくある質問]]<br>
 - [[キルとガードの関係]]
 - [[死因一覧]]
-
-***
-
 ## ・[[★ホストの人は 必ず 読んでね★]]<br>
 
 ***
 
-[[役職一覧]]
+### [[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
