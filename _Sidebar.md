@@ -16,7 +16,7 @@
 
 ***
 
-### [[役職一覧]]
+[[役職一覧]]
 <details close>
 <summary>インポスター陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
