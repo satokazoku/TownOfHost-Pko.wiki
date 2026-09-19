@@ -21,6 +21,7 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
+  <li>[[スピードスター(Pko)]]</li>
   <li>[[プロボーラー(Pko)]]</li>
   <li>[[ヴァンパイア(Pko)]]</li>
   <li>[[パペッティア(Pko)]]</li>
@@ -138,6 +139,7 @@
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
+  <li>[[ケーキ屋(Pko)]]</li>
   <li>[[シェリフ(Pko)]]</li>
   <li>[[パン屋(Pko)]]</li>
   <li>[[トイレファン(Pko)]]</li>
@@ -228,6 +230,7 @@
 <summary>ニュートラル陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
+  <li>[[カメレオン(Pko)]]</li>
   <li>[[ジャッカルドール(Pko)]]</li>
   <li>[[ジェスター(Pko)]]</li>
   <li>[[オポチュニスト(Pko)]]</li>
@@ -294,6 +297,10 @@
 
 <details close>
 <summary>コンビネーション役職</summary>
+<h4>TOH-Kから仕様変更された役職</h4>
+<ul>
+  <li>[[織姫と彦星(Pko)]]</li>
+</ul>
 <h4>TOHPkoで追加された役職</h4>
 <ul>
   <li>[[加虐者と被虐者]]</li>
