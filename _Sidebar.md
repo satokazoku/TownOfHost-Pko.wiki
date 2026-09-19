@@ -21,7 +21,6 @@
 <summary>インポスター陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
-  <li>[[スピードスター(Pko)]]</li>
   <li>[[プロボーラー(Pko)]]</li>
   <li>[[ヴァンパイア(Pko)]]</li>
   <li>[[パペッティア(Pko)]]</li>
@@ -54,6 +53,7 @@
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します<br>
 <ul>
+  <li>[[スピードスター]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
     <ul>
       <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
