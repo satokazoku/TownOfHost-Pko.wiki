@@ -273,7 +273,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/死神">死神</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リモートキラー">リモートキラー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エゴイスト">エゴイスト</a></li>
+  <li>[[エゴイスト]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アーソニスト">アーソニスト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェフ">シェフ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師">ペスト医師</a></li>
