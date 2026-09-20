@@ -27,6 +27,7 @@
   <li>[[パペッティア(Pko)]]</li>
   <li>[[ウォーロック(Pko)]]</li>
   <li>[[クイックキラー(Pko)]]</li>
+  <li>[[スナイパーー(Pko)]]</li>
 </ul>
 <h4>TOH-Pkoで追加された役職</h4>
 <ul>
@@ -36,6 +37,7 @@
   <li>[[イビルスタンドマスター]]</li>
   <li>[[ボマー]]</li>
   <li>[[自爆魔]]</li>
+  <li>[[セイレーン]]</li>
   <li>[[波動砲]]</li>
   <li>[[ダブルキラー]]</li>
   <li>[[侍]]</li>
@@ -73,7 +75,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクトセーバー">コネクトセーバー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/一途な狼">一途な狼</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウィッチ">ウィッチ</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スナイパー">スナイパー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アーチャー">アーチャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペンギン">ペンギン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムシーフ">タイムシーフ</a></li>
