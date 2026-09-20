@@ -66,7 +66,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルアドナー">イビルアドナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルメーカー">イビルメーカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルテラー">イビルテラー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バルーナー">バルーナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジシャン">マジシャン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テレポートキラー">テレポートキラー</a></li>
@@ -452,6 +451,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
   <li>[[ロケット]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
