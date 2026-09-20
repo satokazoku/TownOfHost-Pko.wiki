@@ -84,7 +84,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インサイダー">インサイダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モグラ">モグラ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンチレポーター">アンチレポーター</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレイサー">イレイサー</a></li>
+  <li>[[イレイサー]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェイプマスター">シェイプマスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェイプキラー">シェイプキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ステルス">ステルス</a></li>
