@@ -27,7 +27,7 @@
 **この注意事項はPko開発者によって予告せずに変更する場合があります**
 
 ## 例外事項
-- `Resources/TOHP/Sounds`内のwavファイルは[効果音ラボ](https://soundeffect-lab.info/)様からお借りしております。
+- `Resources/Sounds`内のwavファイルは[効果音ラボ](https://soundeffect-lab.info/)様からお借りしております。
 - このファイルを利用する場合は**借用元サイトからダウンロードした**上で、借用元サイトの利用規約に則ってください。
 
 TOH-Kからある画像に関してはK側の方を参照してね<br>
