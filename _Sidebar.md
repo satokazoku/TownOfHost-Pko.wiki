@@ -235,6 +235,7 @@
   <li>[[ジェスター(Pko)]]</li>
   <li>[[オポチュニスト(Pko)]]</li>
   <li>[[バケネコ(Pko)]]</li>
+  <li>[[マスメディア(Pko)]]</li>
 </ul>
 <h4>TOH-Pkoで追加された役職</h4>
 <ul>
@@ -280,7 +281,6 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー">カースメーカー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー">エクスキューショナー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マドンナ">マドンナ</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マスメディア">マスメディア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ヴァルチャー">ヴァルチャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワーカホリック">ワーカホリック</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サンタクロース">サンタクロース</a></li>
