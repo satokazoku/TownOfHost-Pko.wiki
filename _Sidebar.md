@@ -208,7 +208,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーア">シーア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイキック">サイキック</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サテライト">サテライト</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライター">ライター</a></li>
+  <li>[[ライター]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター">スピードブースター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
