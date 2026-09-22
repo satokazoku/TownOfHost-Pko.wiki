@@ -130,7 +130,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドジェスター">マッドジェスター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベトレイヤー">マッドベトレイヤー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドワーカー">マッドワーカー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドウェア">マッウェア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドウェア">マッドウェア</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイドキックマッドメイト">サイドキックマッドメイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト系役職の設定">マッドメイト系役職の設定</a></li>
 </ul>
