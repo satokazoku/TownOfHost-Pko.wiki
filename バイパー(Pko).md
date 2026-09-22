@@ -1,6 +1,7 @@
 # バイパー
 陣営：インポスター<br>
 判定：バイパー<br>
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/46b729ae-cd22-4f87-aa1a-1f6e39f065d5" /><br>
 
 ## 役職概要<br>
 キルをすると一定時間後死体が消える<br>
