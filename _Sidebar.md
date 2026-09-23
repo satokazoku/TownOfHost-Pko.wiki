@@ -22,6 +22,7 @@
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
   <li>[[バイパー(Pko)]]</li>
+  <li>[[カモフラージャー(Pko)]]</li>
   <li>[[スピードスター(Pko)]]</li>
   <li>[[プロボーラー(Pko)]]</li>
   <li>[[スナイパー(Pko)]]</li>
@@ -445,7 +446,6 @@
   <li>[[海賊]]</li>
   <li>[[マッドシェリフ]]</li>
   <li>[[黒猫]]</li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li>[[モニカ]]</li>
   <li>[[忘却者]]</li>
