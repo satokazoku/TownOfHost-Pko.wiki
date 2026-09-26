@@ -1,7 +1,7 @@
 # スピードスター
 陣営：インポスター<br>
 判定：ファントム<br>
-<img width="auto" height="auto" alt="スクリーンショット 2026-09-19 124058" src="https://github.com/user-attachments/assets/18cd415a-40e6-4ab2-9dc1-d25f749de6c8" /><br>
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/82d7c91c-a49a-47bd-9fbb-6a26a4db264a" /><br>
 
 ## 役職概要<br>
 全員のスピードを一定時間設定値にできる<br>
