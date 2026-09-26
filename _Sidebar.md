@@ -101,6 +101,7 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リミッター">リミッター</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リローダー">リローダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノーティファー">ノーティファー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ボーダーキラー">ボーダーキラー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/デクレッシェンド">デクレッシェンド</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インポスター役職の設定">インポスター役職の設定</a></li>
@@ -450,7 +451,6 @@
   <li>[[モニカ]]</li>
   <li>[[忘却者]]</li>
   <li>[[モイラ]]</li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
 </ul>
