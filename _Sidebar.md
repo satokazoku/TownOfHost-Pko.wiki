@@ -42,6 +42,7 @@
   <li>[[ダブルキラー]]</li>
   <li>[[侍]]</li>
   <li>[[魔術師]]</li>
+  <li>[[ロケット]]</li>
   <li>[[マスマーダー]]</li>
   <li>[[チェイサー]]</li>
   <li>[[スモークメーカー]]</li>
@@ -450,7 +451,6 @@
   <li>[[忘却者]]</li>
   <li>[[モイラ]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/記憶喪失者">記憶喪失者</a></li>
-  <li>[[ロケット]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
 </ul>
