@@ -446,6 +446,7 @@
   <li>[[海賊]]</li>
   <li>[[マッドシェリフ]]</li>
   <li>[[黒猫]]</li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li>[[モニカ]]</li>
   <li>[[忘却者]]</li>
