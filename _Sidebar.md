@@ -145,7 +145,6 @@
 <summary>クルーメイト陣営</summary>
 <h4>TOH-Kから仕様変更された役職</h4>
 <ul>
-  <li>[[ケーキ屋(Pko)]]</li>
   <li>[[シェリフ(Pko)]]</li>
   <li>[[パン屋(Pko)]]</li>
   <li>[[トイレファン(Pko)]]</li>
