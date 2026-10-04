@@ -26,6 +26,7 @@ TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-
 などが主に可能です。<br>
 提案やバグ報告はここでのみ受け付けています<br>
 wikiのミスもサーバー内の`質問、チーター公開ルーム勧誘報告板`内の`wikiミス指摘はこちらから`フォーラムで受け付けています<br>
+# [Wikiのイントロ画像を撮ってくれる人を募集しています!](https://github.com/satokazoku/TownOfHost-Pko/wiki/RoleInfo)
 
 ## リリース
 AmongUsバージョン : **18.0.0**~<br>
