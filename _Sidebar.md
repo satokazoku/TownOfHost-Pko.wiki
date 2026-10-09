@@ -277,6 +277,9 @@
 <h4>TOH・TOHKの役職</h4>
 ※TOH-KのWikiページへ移動します
 <ul>
+☆試験的役職☆<br>
+<li>[[モノクラー]]</li>
+<br>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
