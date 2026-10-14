@@ -58,6 +58,7 @@
   <li>[[テレポーター]]</li>
   <li>[[ビギナーインポスター]]</li>
   <li>[[エボルバー]]</li>
+  <li>[[タイムリーパー]]</li>
   <li>[[ヘイトキラー]]</li>
   <li>[[ミニマリスト]]</li>
   <li>[[ホオジロザメ]]</li>
@@ -453,24 +454,20 @@
 <summary>正式版にはいない役職/属性</summary>
 <h4>リストラ役職</h4>
 <ul>
-  <li>[[タイムリーパー]]</li>
+  <li>[[さつまといも]]</li>
+  <li>[[爆ぜ師]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
-  <li>[[さつまといも]]</li>
   <li>[[ヒッチハイカー]]</li>
-  <li>[[爆ぜ師]]</li>
   <li>[[ハッピージェスター]]</li>
   <li>[[鬼]]</li>
   <li>[[海賊]]</li>
   <li>[[マッドシェリフ]]</li>
   <li>[[黒猫]]</li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カモフラージャー">カモフラージャー</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
   <li>[[モニカ]]</li>
   <li>[[忘却者]]</li>
   <li>[[モイラ]]</li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/爆弾魔">爆弾魔</a></li>
-  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イビルブレンダー">イビルブレンダー</a></li>
 </ul>
 <h4>Debug版でのみ実装</h4>
 <ul>
