@@ -177,6 +177,7 @@
   <li>[[牛乳屋]]</li>
   <li>[[賢者]]</li>
   <li>[[迷者]]&[[英雄]]&[[罪人]]&[[弔人]]</li>
+  <li>[[ブラインダー]]</li>
   <li>[[ラビット]]</li>
   <li>[[サンタ]]</li>
   <li>[[地蔵]]</li>
@@ -284,6 +285,7 @@
 ※TOH-KのWikiページへ移動します
 <ul>
 ☆試験的役職☆<br>
+<li>[[ディカラー]]</li>
 <li>[[モノクラー]]</li>
 <br>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
@@ -348,7 +350,7 @@
 <h4>TOH-Pkoで追加された属性</h4>
 ==Buff==
 <ul>
-  <li>なし</li>
+  <li>[[カルテ]]</li>
 </ul>
 ==Debuff==
 <ul>
