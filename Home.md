@@ -49,7 +49,3 @@ Modが使えなくなるよ!<br>
 このMod使うならMod使えなくなっても受け入れるし、<br>
 その処罰に値する利用方法をしないよ！！<br>
 ってことです。
-
-**TownOfHost-Pkoの開発者**<br>
-　しぇとこch<br>
-　　[Youtube](https://youtube.com/channel/UCM1gs89uwjOJF3EcVc1ZEOA?si=a1ffdwsBjGbJKig6)<br>
