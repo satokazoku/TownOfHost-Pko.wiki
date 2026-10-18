@@ -14,26 +14,6 @@
 この Mod はTOH,TOHKに役職や機能など追加したModです<br>
 TOH-Pkoで起きたバグは本家や他MODには報告しないでまずはTOH-Pkoに報告してください。<br>
 
-また、TOH-Pkoに関する質問、バグ報告は基本、[DiscordServer](https://discord.gg/PQ5CrVHC25)でのみ受け付けております。<br>
-
-## 公式ディスコードサーバーについて
-
-こちらのディスコードサーバーでは<br>
-・雑談<br>
-・質問<br>
-・提案<br>
-・バグ報告<br>
-などが主に可能です。<br>
-提案やバグ報告はここでのみ受け付けています<br>
-wikiのミスもサーバー内の`質問、チーター公開ルーム勧誘報告板`内の`wikiミス指摘はこちらから`フォーラムで受け付けています<br>
-# [Wikiのイントロ画像を撮ってくれる人を募集しています!](https://github.com/satokazoku/TownOfHost-Pko/wiki/RoleInfo)
-
-## リリース
-AmongUsバージョン : **18.0.0**~<br>
-
-**最新版は[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases/latest)**<br>
-過去バージョンは[こちら](https://github.com/satokazoku/TownOfHost-Pko/releases)<br>
-
 -----------------------------------------------
 
 **【絶対に読むんだ】**<br>
