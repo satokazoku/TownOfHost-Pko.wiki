@@ -1,4 +1,3 @@
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/53bbe5a7-f467-4fd7-b344-44039593a15b" />
 2026/10/18 11:26にアップデートの停止が公表されました。
 
 # Welcome to the TownOfHost-Pko Wiki!
