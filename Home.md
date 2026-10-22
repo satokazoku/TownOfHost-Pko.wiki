@@ -1,5 +1,6 @@
 2026/10/18 11:26にアップデートの停止が公表されました。
 # ！このMODを使用しないでください！
+# まだ使われてます。見つけた場合注意喚起をお願いします。
 
 # Welcome to the TownOfHost-Pko Wiki!
 <img width="auto" height="auto" alt="TownOfHost-PKO-logo" src="https://github.com/user-attachments/assets/1a91078d-b924-4040-a56d-ec37fcfd6752" />
