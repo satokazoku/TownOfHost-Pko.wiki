@@ -5,6 +5,19 @@
 # Welcome to the TownOfHost-Pko Wiki!
 <img width="auto" height="auto" alt="TownOfHost-PKO-logo" src="https://github.com/user-attachments/assets/1a91078d-b924-4040-a56d-ec37fcfd6752" />
 
+# 現在できること・できないこと
+## 可能なこと
+- wikiの閲覧
+- MODの**ダウンロード**
+- MODの**導入**
+## 条件付きで可能なこと
+- MODの起動・使用(部屋立て不可、ホーム画面のみ使用可能)
+- アップデート([**v5.38.25.97**](https://github.com/satokazoku/TownOfHost-Pko/releases/tag/v5.38.25.97)のみ)
+## 不可能なこと
+- Discordサーバーへの参加
+- Discordサーバーでの発言
+- 部屋作成
+
 このWikiではTOH-Pkoのことについて紹介していくよ！<br>
 誤字脱字は多分ないと思うけど、あったら指摘してくれると嬉しいです！
 
